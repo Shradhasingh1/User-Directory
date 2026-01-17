@@ -1,4 +1,4 @@
-# User Directory React Project
+# User Directory
 
 ## How to Run
 
