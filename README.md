@@ -1,10 +1,18 @@
-#User Directory
+# User Directory React Project
 
-It is a simple react project that fetchesuser from an external APi and displays the data with a search filter.
+## How to Run
 
-##To run this :
+- **Clone the repository**  
+  `git clone https://github.com/Shradhasingh1/User-Directory.git`
 
-*Clone the repository
-*run "npm install"
-*run "npm run dev"
-*open browser at the recieved URL.
+- **Go into the project folder**  
+  `cd User-Directory`
+
+- **Install dependencies**  
+  `npm install`
+
+- **Run the project**  
+  `npm run dev`
+
+- **Open in browser**  
+  Open the URL shown in the terminal
